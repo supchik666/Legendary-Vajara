@@ -1,9 +1,0 @@
-Manifest-Version: 1.0
-Specification-Title: legendaryvajara
-Specification-Vendor: LypkiyPaket
-Specification-Version: 1
-Implementation-Title: legendaryvajara
-Implementation-Version: 26.3.31
-Implementation-Vendor: LypkiyPaket
-Implementation-Timestamp: 2026-03-31T18:21:28+0200
-

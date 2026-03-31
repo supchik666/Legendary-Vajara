@@ -1,1 +1,10 @@
+.gradle/
+build/
+run/
+out/
+.idea/
+*.iml
 .DS_Store
+steam.dmg
+ingnore.gitignore
+CLAUDE.md

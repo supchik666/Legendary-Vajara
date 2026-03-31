@@ -10,7 +10,6 @@ import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.*;
 import net.minecraft.world.item.enchantment.Enchantment;
-import net.minecraft.world.item.enchantment.EnchantmentHelper;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
@@ -18,7 +17,6 @@ import net.minecraftforge.common.capabilities.Capability;
 import net.minecraftforge.common.capabilities.ForgeCapabilities;
 import net.minecraftforge.common.capabilities.ICapabilityProvider;
 import net.minecraftforge.common.util.LazyOptional;
-import net.minecraftforge.event.level.BlockEvent;
 import org.jetbrains.annotations.Nullable;
 import org.lawet.com.legendaryvajara.misc.Energy;
 import net.minecraft.network.chat.Component;
@@ -27,8 +25,6 @@ import java.util.List;
 ;
 
 import java.awt.*;
-import java.util.List;
-import java.util.Map;
 
 public class VajaraPickaxeItem extends PickaxeItem {
     public VajaraPickaxeItem(Tier tier, int attackDamage, float attackSpeed, Properties properties) {

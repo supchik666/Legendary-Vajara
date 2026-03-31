@@ -1,14 +1,11 @@
 package org.lawet.com.legendaryvajara.Item;
 
 import net.minecraft.world.item.*;
-import net.minecraft.world.level.block.state.BlockState;
-import net.minecraftforge.common.capabilities.ForgeCapabilities;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import org.lawet.com.legendaryvajara.Legendaryvajara;
-import org.lawet.com.legendaryvajara.misc.Energy;
 import org.lawet.com.legendaryvajara.misc.ModToolTiers;
 
 public class ModItems {

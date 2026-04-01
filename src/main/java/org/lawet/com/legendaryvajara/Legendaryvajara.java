@@ -21,11 +21,11 @@ import org.lawet.com.legendaryvajara.Item.VajaraPickaxeItem;
 
 import java.util.Map;
 
-// The value here should match an entry in the META-INF/mods.toml file
+
 @Mod(Legendaryvajara.MOD_ID)
 public class Legendaryvajara {
 
-    // Define mod id in a common place for everything to reference
+
     public static final String MOD_ID = "legendaryvajara";
 
     public Legendaryvajara() {
@@ -43,11 +43,15 @@ public class Legendaryvajara {
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
             event.accept(ModItems.VAJARA);
+
+        }
+        if (event.getTabKey()== CreativeModeTabs.INGREDIENTS){
+            event.accept(ModItems.NETHERITE_COMPOSITE);
         }
     }
 
 
-    // You can use SubscribeEvent and let the Event Bus discover methods to call
+
     @SubscribeEvent
     public void onServerStarting(ServerStartingEvent event) {
 
@@ -68,11 +72,11 @@ public class Legendaryvajara {
                 EnchantmentHelper.setEnchantments(Map.of(Enchantments.BLOCK_FORTUNE, 3), held);
             }
 
-            energy.extractEnergy(500, false);
+            energy.extractEnergy(2000, false);
         });
     }
 
-    // You can use EventBusSubscriber to automatically register all static methods in the class annotated with @SubscribeEvent
+
     @Mod.EventBusSubscriber(modid = MOD_ID, bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
     public static class ClientModEvents {
 

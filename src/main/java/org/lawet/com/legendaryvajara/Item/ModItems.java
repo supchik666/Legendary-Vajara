@@ -13,6 +13,9 @@ public class ModItems {
 
     public static final RegistryObject<Item> VAJARA = ITEMS.register("vajara", () -> new VajaraPickaxeItem(ModToolTiers.VAJARA, 1, -2.8F, new Item.Properties().rarity(Rarity.UNCOMMON)));
 
+    public static final  RegistryObject<Item> NETHERITE_COMPOSITE = ITEMS.register("netherite_composite", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+
+
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
